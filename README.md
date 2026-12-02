@@ -41,7 +41,7 @@ npx skills add isatimur/letter-md
 Command line (Node 20 or newer):
 
 ```bash
-npx letter-md render letter.json --theme chambers --standard din-b
+npx github:isatimur/letter-md render letter.json --theme chambers --standard din-b
 ```
 
 ## Ask your agent
