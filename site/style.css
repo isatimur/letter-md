@@ -104,7 +104,7 @@ section { padding: 88px 0; }
 
 .install { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; margin-top: 36px; }
 .install h3 { font: 500 13px/1 var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--soft); }
-.install .code { margin-top: 14px; font-size: 13px; }
+.install .code { margin-top: 14px; font-size: 13px; white-space: pre-wrap; overflow-wrap: anywhere; }
 
 .foot { background: var(--ink); color: #c8cddb; padding: 48px 0 56px; }
 .foot .small { color: #a3aabd; }
