@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/letter-md.schema.json",
+  "standard": "us-block",
+  "theme": "launch",
+  "lang": "en",
+  "sender": {
+    "name": "Orrery Fields",
+    "tagline": "Software for small observatories",
+    "address": ["418 Larkin Street, Suite 300", "Oakland, CA 94612"],
+    "phone": "(510) 555-0142",
+    "email": "people@orreryfields.example",
+    "web": "orreryfields.example",
+    "details": ["Orrery Fields, Inc.", "A Delaware corporation"]
+  },
+  "recipient": {
+    "address": ["Ms. Priya Raman", "2207 Alcatraz Avenue", "Berkeley, CA 94705"]
+  },
+  "date": "2026-11-16",
+  "reference": "OF-HR-2026-031",
+  "subject": "Offer of employment: Senior Firmware Engineer",
+  "salutation": "Dear Ms. Raman:",
+  "body": [
+    "Thank you for the time you spent with our team over the last three weeks. We are delighted to offer you the position of Senior Firmware Engineer at Orrery Fields, reporting to Malik Osei, Engineering Lead.",
+    "The details of the offer are:\n- Start date: Monday, January 11, 2027\n- Base salary: $168,000 per year, paid twice a month\n- Equity: an option grant as set out in the enclosed summary\n- Location: our Oakland office, with remote work on Tuesdays and Fridays",
+    "This offer depends on the usual reference and right-to-work checks. The enclosed summary lists the benefits and the documents we will ask for on your first day.",
+    "Please sign and return the offer summary by Friday, November 27, 2026. If you have any questions, call me at (510) 555-0142 or write to people@orreryfields.example."
+  ],
+  "closing": "Sincerely,",
+  "signature": {
+    "name": "Teodora Vance",
+    "title": "Head of People",
+    "image": "assets/signature-teodora-vance.svg"
+  },
+  "enclosures": ["Offer summary", "Benefits overview"]
+}

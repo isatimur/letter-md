@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Letter social preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Instrument+Sans:wght@400;500&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1280px; height: 640px; overflow: hidden; }
+  body { background: #eceee9; color: #111726; font-family: "Instrument Sans", Arial, sans-serif; position: relative; }
+  .air { position: absolute; left: 0; right: 0; top: 0; height: 16px; background: repeating-linear-gradient(-45deg, #c8243a 0 22px, #fbfbf9 22px 34px, #2340c4 34px 56px, #fbfbf9 56px 68px); }
+  .air.b { top: auto; bottom: 0; }
+  .copy { position: absolute; left: 80px; top: 16px; bottom: 16px; width: 600px; display: flex; flex-direction: column; justify-content: center; gap: 22px; }
+  .name { font: 500 22px/1 "JetBrains Mono", monospace; color: #c8243a; letter-spacing: .04em; }
+  h1 { font: 400 84px/.98 "Instrument Serif", Georgia, serif; letter-spacing: -.015em; }
+  h1 em { color: #2340c4; }
+  p { font-size: 27px; line-height: 1.32; color: #4c5466; max-width: 560px; }
+  .tags { font: 500 17px/1 "JetBrains Mono", monospace; display: flex; gap: 12px; margin-top: 6px; }
+  .tags span { border: 2px solid #111726; padding: 8px 11px; }
+  .sheet { position: absolute; width: 360px; background: #fff; box-shadow: 0 2px 4px rgba(17,23,38,.12), 0 28px 56px rgba(17,23,38,.22); }
+  .back { right: 64px; top: 52px; transform: rotate(4deg); }
+  .front { right: 250px; top: 92px; transform: rotate(-3deg); }
+</style>
+</head>
+<body>
+  <div class="air"></div>
+  <div class="copy">
+    <div class="name">letter-md</div>
+    <h1>Say what you need. Get a <em>proper</em> letter.</h1>
+    <p>Your letterhead, the right envelope window, fold marks and page numbers. One file to print.</p>
+    <div class="tags"><span>DIN 5008</span><span>US · UK</span><span>mail merge</span><span>MIT</span></div>
+  </div>
+  <img class="sheet back" src="../../site/shots/tenancy-notice.jpg" alt="">
+  <img class="sheet front" src="../../site/shots/guides-din-b.jpg" alt="">
+  <div class="air b"></div>
+</body>
+</html>

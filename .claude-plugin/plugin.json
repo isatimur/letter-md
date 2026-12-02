@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "letter-md",
+  "displayName": "Letter",
+  "version": "0.1.0",
+  "description": "Say what you need to write, get a properly laid-out letter on your own letterhead. DIN 5008, UK and US layouts, mail merge and five letterheads, as one print-ready HTML file. Install: /plugin marketplace add isatimur/letter-md.",
+  "author": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "homepage": "https://isatimur.github.io/letter-md/",
+  "repository": "https://github.com/isatimur/letter-md",
+  "license": "MIT",
+  "keywords": ["letter", "letterhead", "din-5008", "mail-merge", "print", "pdf", "agent-skill", "claude-code", "claude-skill"]
+}

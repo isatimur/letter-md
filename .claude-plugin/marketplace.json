@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace-manifest.json",
+  "name": "letter-md",
+  "owner": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "description": "Say what you need to write, get a properly laid-out letter on your own letterhead. Install via /plugin marketplace add isatimur/letter-md or npx skills add isatimur/letter-md.",
+  "plugins": [
+    {
+      "name": "letter-md",
+      "source": "./",
+      "description": "letter-md skill: what you need to say → letter JSON → validate → letterhead previews → one print-ready HTML letter (DIN 5008, UK, US) or a mail merge.",
+      "homepage": "https://isatimur.github.io/letter-md/",
+      "license": "MIT",
+      "keywords": ["letter", "letterhead", "din-5008", "mail-merge", "print", "agent-skill"]
+    }
+  ]
+}

@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Application for the Project Architect position · Noor Haddad</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..700&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+<style>
+@page{size:215.9mm 279.4mm;margin:0}
+:root{--pw:215.9mm}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#d9dde3;min-height:100vh;padding:40px 16px;display:flex;flex-direction:column;align-items:center;gap:40px}
+.letter{display:flex;flex-direction:column;align-items:center;gap:28px}
+.page{position:relative;flex:none;width:var(--pw);height:var(--ph);overflow:hidden;background:#fff;
+  box-shadow:0 1px 2px rgba(20,30,50,.10),0 18px 40px rgba(20,30,50,.16);overflow-wrap:break-word;
+  font-size:var(--fs);line-height:var(--lhr);--line:calc(var(--fs) * var(--lhr))}
+.lh{position:absolute;left:0;right:0;top:0;height:var(--head)}
+.lf{position:absolute;left:var(--ml);right:var(--mr);bottom:0;height:var(--foot)}
+.addr{position:absolute;left:var(--ax);top:var(--ay);width:var(--aw);height:var(--ah);padding-inline:var(--apad)}
+.addr-zone{height:var(--azone);display:flex;flex-direction:column;justify-content:space-between;padding-top:1.2mm;padding-bottom:1mm}
+.addr-return{font-size:6.5pt;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-decoration:underline;text-decoration-thickness:.15mm;text-underline-offset:.5mm}
+.addr-notice{font-size:8pt;line-height:1.25;font-weight:600;letter-spacing:.02em}
+.addr-lines{line-height:1.2}
+.addr-lines .notice-inline{display:block;font-size:.85em;font-weight:600;letter-spacing:.04em;text-transform:uppercase;margin-bottom:1.2mm}
+.info{position:absolute;left:var(--ix);top:var(--iy);width:var(--iw)}
+.info-row+.info-row{margin-top:1.4mm}
+.info dt{font-size:6.8pt;line-height:1.25}
+.info dd{font-size:8.6pt;line-height:1.3}
+.datebox{position:absolute;left:var(--dx);top:var(--dy);right:var(--mr)}
+.datebox .refs{margin-top:.2em;font-size:.88em}
+.flow{position:absolute;left:var(--ml);right:var(--mr);top:var(--ft);bottom:var(--fb);overflow:hidden}
+.flow>*{margin-top:var(--line)}
+.flow>:first-child{margin-top:0!important}
+.flow .f-subject{font-weight:700}
+.flow>.f-tight{margin-top:.3em}
+.flow .split-tail{text-indent:0!important}
+.flow ul.para{list-style:none}
+.flow ul.para li{position:relative;padding-inline-start:1.3em}
+.flow ul.para li::before{content:"–";position:absolute;inset-inline-start:.2em}
+.flow ul.para li+li{margin-top:.15em}
+.std-din-a .flow .f-salute,.std-din-b .flow .f-salute{margin-top:calc(var(--line) * 2)}
+.f-sign{break-inside:avoid}
+.f-sign .sig-space{height:calc(var(--line) * 3);display:flex;align-items:flex-end}
+.f-sign .sig-space img{display:block;max-height:calc(var(--line) * 3);max-width:62mm;object-fit:contain;object-position:left bottom}
+.f-sign .sig-name{display:block}
+.f-sign .sig-title{display:block}
+.mod .f-sign,.mod .f-close-col{margin-inline-start:var(--modx)}
+.f-enc,.f-cc{font-size:.92em}
+.f-tail>*+*{margin-top:calc(var(--line) * .6)}
+.f-enc .lbl,.f-cc .lbl{display:block}
+.pno{position:absolute;right:var(--mr);bottom:calc(var(--foot) + 2mm);font-size:7.5pt;line-height:1;letter-spacing:.04em}
+.ch{position:absolute;left:var(--ml);right:var(--mr);top:12mm;display:flex;gap:4mm;align-items:baseline;font-size:7.5pt;line-height:1.3;padding-bottom:2mm}
+.ch .ch-to{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ch .pno{position:static;margin-inline-start:auto;white-space:nowrap}
+.page-next{--foot:18mm}
+.page-next .pno-foot{display:none}
+.mark{position:absolute;left:0;height:0;border-top:.25mm solid #9aa1ab}
+.mark-fold{width:5mm}
+.mark-hole{width:8mm}
+.guide{position:absolute;border:.3mm dashed #e0115f;pointer-events:none;z-index:5}
+.guide b{position:absolute;left:0;top:-3.6mm;font:600 6.4pt/1 ui-monospace,Menlo,monospace;color:#e0115f;white-space:nowrap;background:rgba(255,255,255,.85);padding:.3mm .8mm}
+.guide-line{position:absolute;left:0;right:0;height:0;border-top:.3mm dashed #0b72e7;z-index:5}
+.guide-line b{position:absolute;right:2mm;top:-3.4mm;font:600 6.4pt/1 ui-monospace,Menlo,monospace;color:#0b72e7;background:rgba(255,255,255,.85);padding:.3mm .8mm}
+.preview{display:flex;flex-direction:column;align-items:center;gap:12px}
+.preview .letter{zoom:.56}
+.previews{display:flex;flex-wrap:wrap;gap:36px;justify-content:center;align-items:flex-start}
+.preview figcaption{font:500 15px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#1d2430}
+.preview figcaption span{color:#5d6675;font-weight:400}
+@media print{
+  html,body{width:var(--pw);background:none}
+  body{padding:0;display:block;min-height:0}
+  .letter{display:block}
+  .page{box-shadow:none;break-before:page;margin:0}
+  .letter:first-of-type>.page:first-child{break-before:auto}
+}
+
+.theme-atelier{--fs:9pt;--lhr:1.58;color:#111214;font-family:"Archivo","Helvetica Neue",Arial,"Noto Sans Arabic","Noto Sans JP",sans-serif;font-stretch:100%}
+.theme-atelier .a-head{position:absolute;left:var(--ml);right:var(--mr);top:12mm;display:flex;justify-content:space-between;align-items:flex-start;gap:8mm}
+.theme-atelier.std-din-a .a-head{top:7mm}
+.theme-atelier .a-name{display:flex;align-items:center;gap:2.6mm;font-stretch:125%;font-weight:600;font-size:9pt;line-height:1.1;letter-spacing:.26em;text-transform:uppercase}
+.theme-atelier .a-name i{flex:none;width:3.4mm;height:3.4mm;background:#111214}
+.theme-atelier .a-tag{margin-top:1.6mm;padding-inline-start:6mm;font-size:7.6pt;line-height:1.3;color:#6c7078;letter-spacing:.02em}
+.theme-atelier .a-cols{display:flex;gap:7mm}
+.theme-atelier .a-col{display:flex;flex-direction:column;font-size:7pt;line-height:1.42;min-width:22mm}
+.theme-atelier .a-lbl{font-family:"IBM Plex Mono",ui-monospace,Menlo,monospace;font-size:5.6pt;letter-spacing:.14em;text-transform:uppercase;color:#6c7078;margin-bottom:.8mm}
+.theme-atelier .a-scale{position:absolute;left:var(--ml);right:var(--mr);bottom:4.5mm;height:2.2mm;border-bottom:.25mm solid #111214;
+  background:repeating-linear-gradient(to right,#111214 0 .2mm,transparent .2mm 10mm) left bottom/100% 2.2mm no-repeat,repeating-linear-gradient(to right,#6c7078 0 .15mm,transparent .15mm 2mm) left bottom/100% 1mm no-repeat}
+.theme-atelier.std-din-a .a-head + .a-scale{bottom:2.5mm}
+.theme-atelier .addr-return{font-size:6pt;color:#6c7078;text-decoration:none;font-family:"IBM Plex Mono",ui-monospace,monospace;letter-spacing:.02em}
+.theme-atelier .addr-notice{font-family:"IBM Plex Mono",ui-monospace,monospace;font-weight:500;font-size:7pt;letter-spacing:.1em;text-transform:uppercase}
+.theme-atelier .addr-lines{font-size:9pt}
+.theme-atelier .info dt,.theme-atelier .datebox .refs{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:5.8pt;letter-spacing:.12em;text-transform:uppercase;color:#6c7078}
+.theme-atelier .info dd{font-size:8.4pt}
+.theme-atelier .flow .f-subject{font-weight:600;font-size:.94em;letter-spacing:.09em;text-transform:uppercase}
+.theme-atelier .flow ul.para li::before{content:"";top:.62em;width:.9mm;height:.9mm;background:#111214}
+.theme-atelier .f-sign .sig-name{font-weight:600}
+.theme-atelier .f-sign .sig-title,.theme-atelier .f-sign .sig-company{color:#6c7078}
+.theme-atelier .f-enc .lbl,.theme-atelier .f-cc .lbl{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.72em;letter-spacing:.14em;text-transform:uppercase;color:#6c7078}
+.theme-atelier .a-foot{position:absolute;left:0;right:0;bottom:9mm;height:10mm}
+.theme-atelier .a-foot .a-scale{left:0;right:0;top:0;bottom:auto;border-bottom:0;border-top:.25mm solid #111214;
+  background:repeating-linear-gradient(to right,#111214 0 .2mm,transparent .2mm 10mm) left top/100% 2mm no-repeat}
+.theme-atelier .a-legal{position:absolute;left:0;right:0;top:4.4mm;display:flex;flex-wrap:wrap;gap:1mm 6mm;font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:5.9pt;line-height:1.4;color:#6c7078}
+.theme-atelier .pno{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:6.6pt;letter-spacing:.1em;text-transform:uppercase;color:#6c7078}
+.theme-atelier .ch{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:6.6pt;letter-spacing:.06em;color:#6c7078;border-bottom:.25mm solid #111214}
+.theme-atelier .ch .ch-from{font-family:"Archivo",Arial,sans-serif;font-stretch:125%;font-weight:600;font-size:7pt;letter-spacing:.24em;text-transform:uppercase;color:#111214}
+.theme-atelier .mark{border-color:#c9ccd1}
+
+</style>
+</head>
+<body>
+<div class="letter">
+<article class="page theme-atelier std-us-modified mod page-1" style="--pw:215.9mm;--ph:279.4mm;--ml:25.4mm;--mr:25.4mm;--head:40mm;--foot:22mm;--ax:22.23mm;--ay:63.5mm;--aw:114.3mm;--ah:16.93mm;--apad:3.18mm;--azone:0mm;--dx:107.95mm;--dy:46mm;--ft:85.43mm;--fb:29mm;--modx:82.55mm">
+<span class="mark mark-fold" style="top:93.13mm"></span><span class="mark mark-fold" style="top:186.27mm"></span><header class="lh"><div class="a-head">
+<div class="a-id"><p class="a-name" dir="auto"><i aria-hidden="true"></i>Noor Haddad</p><p class="a-tag" dir="auto">Architect, M.Arch.</p></div>
+<div class="a-cols"><div class="a-col"><span class="a-lbl">01</span><span dir="auto">1120 West Cullerton Street, Apt 2</span><span dir="auto">Chicago, IL 60608</span></div><div class="a-col"><span class="a-lbl">02</span><span dir="auto">(312) 555-0176</span><span dir="auto">noor.haddad@mail.example</span></div></div>
+</div><div class="a-scale" aria-hidden="true"></div></header>
+<div class="addr"><p class="addr-lines" dir="auto">Ms. Elin Marsh, Hiring Committee<br>Marsh Okafor Studio<br>300 North Canal Street, Floor 6<br>Chicago, IL 60606</p></div>
+<div class="datebox"><p class="date" dir="auto">November 12, 2026</p></div>
+<div class="flow"><p class="f-salute keep" dir="auto">Dear Ms. Marsh:</p><p class="f-subject keep" dir="auto">Application for the Project Architect position</p>
+<p class="para f-p" dir="auto">I am applying for the Project Architect position that Marsh Okafor Studio posted on November 3. I have spent six years designing small public buildings in timber and brick, and I would like to bring that work to your library and school projects.</p>
+<p class="para f-p" dir="auto">At my current practice I led the design of a branch library for a town of nine thousand people, from the first community meeting to the day the doors opened. I drew the construction set, ran the weekly site meetings, and worked with the carpenters on the glulam roof details.</p>
+<p class="para f-p" dir="auto">Your studio&#39;s approach to daylight is the reason I am writing. I have studied how your reading rooms use clerestory windows and deep reveals, and I would be glad to talk about how I have handled glare and heat gain in my own work.</p>
+<p class="para f-p" dir="auto">My résumé and a short portfolio are enclosed. I am available for an interview at any time that suits the committee, and I can bring drawings and models from the library project.</p>
+<div class="f-sign keep"><p class="sig-close" dir="auto">Sincerely,</p><div class="sig-space"></div><p dir="auto"><span class="sig-name">Noor Haddad</span></p></div>
+<div class="f-tail"><p class="f-enc" dir="auto"><span class="lbl">Enclosures</span>Résumé<br>Portfolio, 12 pages</p></div></div>
+<p class="pno pno-foot" data-fmt="Page {n} of {total}" hidden></p>
+<footer class="lf"><div class="a-foot"><div class="a-scale" aria-hidden="true"></div></div></footer>
+</article>
+<template class="next"><article class="page theme-atelier std-us-modified mod page-next" style="--pw:215.9mm;--ph:279.4mm;--ml:25.4mm;--mr:25.4mm;--head:40mm;--foot:22mm;--ax:22.23mm;--ay:63.5mm;--aw:114.3mm;--ah:16.93mm;--apad:3.18mm;--azone:0mm;--dx:107.95mm;--dy:46mm;--ft:30mm;--fb:25mm;--modx:82.55mm">
+<header class="ch"><span class="ch-from" dir="auto">Noor Haddad</span><span class="ch-to" dir="auto">Ms. Elin Marsh, Hiring Committee</span><span class="ch-date" dir="auto">November 12, 2026</span><span class="pno" data-fmt="Page {n} of {total}"></span></header>
+<div class="flow"></div>
+</article></template>
+</div>
+<script>(function paginateLetters() {
+  var ORIG = new Map();
+
+  function overflows(flow) {
+    return flow.scrollHeight > flow.clientHeight + 1;
+  }
+
+  // Ratio between layout pixels and screen pixels (1 unless the page is zoomed).
+  function scaleOf(page) {
+    return page.getBoundingClientRect().width / page.offsetWidth || 1;
+  }
+
+  function lineHeight(el, k) {
+    var lh = parseFloat(getComputedStyle(el).lineHeight);
+    if (!lh) lh = parseFloat(getComputedStyle(el).fontSize) * 1.4;
+    return lh * k;
+  }
+
+  // Break points: the end of each word, as [textNode, headEnd, tailStart].
+  function breaks(el) {
+    var out = [];
+    var walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+    var node;
+    while ((node = walker.nextNode())) {
+      var re = /\s+/g;
+      var m;
+      while ((m = re.exec(node.data))) out.push([node, m.index, m.index + m[0].length]);
+    }
+    return out;
+  }
+
+  // Split a paragraph so the head fills the space left in flow (or keeps at
+  // most maxLines lines). Returns the tail as a new paragraph, or null when it
+  // should move whole.
+  function splitParagraph(el, flow, k, maxLines) {
+    var lh = lineHeight(el, k);
+    var box = el.getBoundingClientRect();
+    var bottom = flow.getBoundingClientRect().bottom;
+    var total = Math.round(box.height / lh);
+    var fit = Math.floor((bottom - box.top) / lh + 0.02);
+    if (maxLines !== undefined) fit = Math.min(fit, maxLines);
+    if (total - fit < 2) fit = total - 2; // no single line at the head of the next page
+    if (fit < 2) return null; // no single line at the foot of this page
+    var limit = box.top + fit * lh + lh * 0.25;
+    var points = breaks(el);
+    var range = document.createRange();
+    var lo = 0;
+    var hi = points.length - 1;
+    var best = -1;
+    while (lo <= hi) {
+      var mid = (lo + hi) >> 1;
+      range.setStart(el, 0);
+      range.setEnd(points[mid][0], points[mid][1]);
+      if (range.getBoundingClientRect().bottom <= limit) {
+        best = mid;
+        lo = mid + 1;
+      } else hi = mid - 1;
+    }
+    if (best < 0) return null;
+    var p = points[best];
+    range.setStart(p[0], p[2]);
+    range.setEndAfter(el.lastChild);
+    var rest = range.extractContents();
+    p[0].data = p[0].data.slice(0, p[1]);
+    var tail = el.cloneNode(false);
+    tail.appendChild(rest);
+    el.classList.add('split-head');
+    tail.classList.add('split-tail');
+    return tail;
+  }
+
+  // Split a list between items. Returns the tail list, or null.
+  function splitList(el, flow) {
+    var tail = el.cloneNode(false);
+    while (overflows(flow) && el.children.length > 1) tail.insertBefore(el.lastElementChild, tail.firstChild);
+    if (overflows(flow) || !tail.children.length) {
+      while (tail.firstChild) el.appendChild(tail.firstChild);
+      return null;
+    }
+    tail.classList.add('split-tail');
+    return tail;
+  }
+
+  // Push the text below the address, date and info blocks when they run long.
+  function clearBlocks(page, flow) {
+    var lowest = 0;
+    page.querySelectorAll('.addr, .info, .datebox').forEach(function (b) {
+      lowest = Math.max(lowest, b.offsetTop + Math.max(b.offsetHeight, b.scrollHeight));
+    });
+    flow.style.top = '';
+    var gap = parseFloat(getComputedStyle(flow).lineHeight) || 16;
+    if (lowest + gap > flow.offsetTop) flow.style.top = lowest + gap + 'px';
+  }
+
+  function paginate(letter) {
+    var first = letter.querySelector('.page');
+    var flow = first.querySelector('.flow');
+    var tpl = letter.querySelector('template.next');
+    if (!ORIG.has(letter)) ORIG.set(letter, flow.innerHTML);
+    letter.querySelectorAll('.page-next').forEach(function (p) {
+      p.remove();
+    });
+    flow.innerHTML = ORIG.get(letter);
+    clearBlocks(first, flow);
+    var k = scaleOf(first);
+    var blocks = Array.prototype.slice.call(flow.children);
+    flow.innerHTML = '';
+    var bad = 0;
+
+    function nextPage() {
+      var page = tpl.content.firstElementChild.cloneNode(true);
+      letter.insertBefore(page, tpl);
+      flow = page.querySelector('.flow');
+    }
+
+    for (var i = 0; i < blocks.length; i++) {
+      var b = blocks[i];
+      flow.appendChild(b);
+      var guard = 0;
+      while (overflows(flow) && guard++ < 50) {
+        var tail = null;
+        if (b.matches('p.para')) tail = splitParagraph(b, flow, k);
+        else if (b.matches('ul.para, ol.para')) tail = splitList(b, flow);
+        if (tail) {
+          nextPage();
+          flow.appendChild(tail);
+          b = tail;
+          continue;
+        }
+        if (flow.children.length === 1) {
+          bad++; // too tall for an empty page
+          break;
+        }
+        var carry = [b];
+        flow.removeChild(b);
+        while (flow.children.length > 1 && flow.lastElementChild.classList.contains('keep')) {
+          carry.unshift(flow.lastElementChild);
+          flow.removeChild(flow.lastElementChild);
+        }
+        // The sign-off never starts a page alone: two lines of text come with it.
+        if (carry[0].classList.contains('f-sign') && flow.children.length > 1) {
+          var prev = flow.lastElementChild;
+          var lines = prev.matches('p.para') ? Math.round(prev.getBoundingClientRect().height / lineHeight(prev, k)) : 0;
+          var moved = lines >= 4 ? splitParagraph(prev, flow, k, lines - 2) : null;
+          if (moved) carry.unshift(moved);
+          else {
+            carry.unshift(prev);
+            flow.removeChild(prev);
+          }
+        }
+        nextPage();
+        carry.forEach(function (c) {
+          flow.appendChild(c);
+        });
+      }
+    }
+
+    var pages = letter.querySelectorAll('.page');
+    pages.forEach(function (page, n) {
+      page.querySelectorAll('.pno').forEach(function (el) {
+        el.textContent = (el.getAttribute('data-fmt') || '{n} / {total}').replace('{n}', n + 1).replace('{total}', pages.length);
+        el.hidden = pages.length < 2;
+      });
+      page.querySelectorAll('.flow').forEach(function (f) {
+        if (overflows(f)) bad++;
+      });
+    });
+    letter.setAttribute('data-pages', String(pages.length));
+    return { bad: bad, pages: pages.length };
+  }
+
+  function run() {
+    var bad = 0;
+    var pages = 0;
+    document.querySelectorAll('.letter').forEach(function (letter) {
+      var r = paginate(letter);
+      bad += r.bad;
+      pages += r.pages;
+    });
+    document.documentElement.setAttribute('data-pages', String(pages));
+    document.documentElement.setAttribute('data-fit', bad ? 'overflow' : 'ok');
+  }
+
+  run();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(run);
+  addEventListener('load', run);
+  addEventListener('beforeprint', run);
+})();</script>
+</body>
+</html>

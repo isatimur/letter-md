@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/letter-md.schema.json",
+  "standard": "uk",
+  "theme": "chambers",
+  "lang": "en",
+  "sender": {
+    "name": "Hartwell & Ode",
+    "tagline": "Solicitors",
+    "address": ["14 Quayside Chambers", "Bristol BS1 4QX"],
+    "phone": "0117 496 0381",
+    "email": "property@hartwell-ode.example",
+    "details": ["Hartwell & Ode LLP, a limited liability partnership registered in England and Wales. A list of members is open for inspection at the address above."]
+  },
+  "recipient": {
+    "notice": "Private and confidential",
+    "address": ["Mr Callum Reyes", "Flat 3, 22 Windmill Row", "Bristol BS3 1JT"]
+  },
+  "date": "2026-11-09",
+  "reference": "TEN/0457/AO",
+  "subject": "Your notice to end the tenancy of Flat 3, 22 Windmill Row",
+  "salutation": "Dear Mr Reyes,",
+  "body": [
+    "We act for your landlord, Ms Ingrid Holm. Thank you for your letter of 2 November 2026, which gives notice that you wish to end your tenancy.",
+    "Ms Holm accepts your notice. Your tenancy will end on Sunday 31 January 2027, and rent is due up to and including that date.",
+    "Before you leave, please:\n- return all keys, including the bicycle store key, to our office\n- take final meter readings for gas and electricity, with a photograph of each meter\n- send us a forwarding address in writing",
+    "Our property manager, Ms Delia Fenn, will contact you to book a check-out visit in the last week of January. You are welcome to be present.",
+    "Your deposit will be dealt with under the terms of the scheme that protects it. We will write to you again after the check-out visit.",
+    "If anything in this letter is unclear, please call Ms Fenn on 0117 496 0381, quoting the reference above."
+  ],
+  "closing": "Yours sincerely,",
+  "signature": {
+    "name": "Amara Ode",
+    "title": "Partner"
+  },
+  "cc": ["Ms Ingrid Holm"]
+}

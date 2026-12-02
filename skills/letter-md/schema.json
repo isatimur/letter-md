@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/isatimur/letter-md/main/schema/letter-md.schema.json",
+  "title": "Letter",
+  "description": "One formal letter on a letterhead, laid out to a national standard and rendered to print-ready HTML.",
+  "type": "object",
+  "required": ["sender", "recipient", "date", "salutation", "body", "closing", "signature"],
+  "additionalProperties": false,
+  "$defs": {
+    "lines": { "type": "array", "items": { "type": "string" } }
+  },
+  "properties": {
+    "$schema": { "type": "string" },
+    "standard": { "enum": ["din-a", "din-b", "uk", "us-block", "us-modified"], "default": "uk", "description": "Page layout standard. Sets paper size, address window, fold marks and the order of subject and salutation." },
+    "theme": { "enum": ["chambers", "atelier", "commons", "launch", "studio"], "default": "chambers" },
+    "lang": { "type": "string", "pattern": "^[A-Za-z]{2,3}(-[A-Za-z0-9]{2,8})*$", "default": "en", "description": "BCP 47 language tag. Sets the date format and the printed labels. Arabic, Hebrew, Persian and Urdu set the page right to left." },
+    "sender": {
+      "type": "object",
+      "required": ["name"],
+      "additionalProperties": false,
+      "description": "The letterhead.",
+      "properties": {
+        "name": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "tagline": { "type": "string", "maxLength": 100 },
+        "monogram": { "type": "string", "maxLength": 3, "description": "Initials for themes with a mark. Default: the first letters of the name." },
+        "address": { "$ref": "#/$defs/lines", "maxItems": 5, "items": { "type": "string", "maxLength": 80 } },
+        "phone": { "type": "string", "maxLength": 40 },
+        "email": { "type": "string", "maxLength": 80 },
+        "web": { "type": "string", "maxLength": 80 },
+        "details": { "$ref": "#/$defs/lines", "maxItems": 4, "items": { "type": "string", "maxLength": 160 }, "description": "Footer lines: registration, bank details, registered office." }
+      }
+    },
+    "recipient": {
+      "type": "object",
+      "required": ["address"],
+      "additionalProperties": false,
+      "properties": {
+        "address": { "$ref": "#/$defs/lines", "minItems": 1, "maxItems": 9, "items": { "type": "string", "maxLength": 80 }, "description": "Address lines as they appear in the envelope window." },
+        "notice": { "type": "string", "maxLength": 60, "description": "A mailing notice such as \"Private and confidential\" or \"Einschreiben\"." }
+      }
+    },
+    "date": { "type": "string", "minLength": 1, "maxLength": 40, "description": "An ISO date (2026-11-14) is printed in the letter's language. Other text is printed as written." },
+    "place": { "type": "string", "maxLength": 60 },
+    "reference": { "type": "string", "maxLength": 60, "description": "Our reference." },
+    "yourReference": { "type": "string", "maxLength": 60 },
+    "subject": { "type": "string", "maxLength": 200 },
+    "salutation": { "type": "string", "minLength": 1, "maxLength": 120 },
+    "body": {
+      "description": "Text or a list of paragraphs. A blank line starts a paragraph. Lines that start with \"- \" form a list.",
+      "oneOf": [
+        { "type": "string", "minLength": 1, "maxLength": 12000 },
+        { "type": "array", "minItems": 1, "items": { "type": "string" } }
+      ]
+    },
+    "closing": { "type": "string", "minLength": 1, "maxLength": 80 },
+    "signature": {
+      "type": "object",
+      "required": ["name"],
+      "additionalProperties": false,
+      "properties": {
+        "name": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "title": { "type": "string", "maxLength": 120 },
+        "company": { "type": "string", "maxLength": 100 },
+        "image": { "type": "string", "maxLength": 3000000, "description": "A PNG, JPEG, GIF, WebP or SVG file path relative to the JSON file, or a data:image/...;base64 URI." }
+      }
+    },
+    "enclosures": { "$ref": "#/$defs/lines", "maxItems": 10, "items": { "type": "string", "maxLength": 120 } },
+    "cc": { "$ref": "#/$defs/lines", "maxItems": 10, "items": { "type": "string", "maxLength": 120 } },
+    "labels": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Override the printed labels. \"page\" may use {n} and {total}.",
+      "properties": {
+        "yourRef": { "type": "string", "maxLength": 60 },
+        "ourRef": { "type": "string", "maxLength": 60 },
+        "date": { "type": "string", "maxLength": 60 },
+        "page": { "type": "string", "maxLength": 60 },
+        "enclosure": { "type": "string", "maxLength": 60 },
+        "enclosures": { "type": "string", "maxLength": 60 },
+        "cc": { "type": "string", "maxLength": 60 }
+      }
+    },
+    "marks": { "type": "boolean", "default": true, "description": "Print fold and hole marks at the left edge." }
+  }
+}

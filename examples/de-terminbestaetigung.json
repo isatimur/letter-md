@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/letter-md.schema.json",
+  "standard": "din-b",
+  "theme": "chambers",
+  "lang": "de",
+  "sender": {
+    "name": "Brandt & Okonkwo",
+    "tagline": "Rechtsanwälte · Partnerschaft mbB",
+    "address": ["Hohe Bleichen 12", "20354 Hamburg"],
+    "email": "kanzlei@brandt-okonkwo.example",
+    "web": "brandt-okonkwo.example",
+    "details": ["Brandt & Okonkwo Rechtsanwälte Partnerschaft mbB, Sitz Hamburg", "Bankverbindung: IBAN DE00 0000 0000 0000 0000 00"]
+  },
+  "recipient": {
+    "address": ["Frau", "Dr. Henrike Albers", "Rosenweg 7", "22609 Hamburg"]
+  },
+  "date": "2026-11-12",
+  "yourReference": "E-Mail vom 3. November 2026",
+  "reference": "AO/2026/0912",
+  "subject": "Bestätigung Ihres Besprechungstermins am 26. November 2026",
+  "salutation": "Sehr geehrte Frau Dr. Albers,",
+  "body": [
+    "vielen Dank für Ihre E-Mail vom 3. November 2026. Gern bestätigen wir Ihren Termin für ein erstes Gespräch am Donnerstag, 26. November 2026, um 10:00 Uhr in unserer Kanzlei.",
+    "Bitte bringen Sie zu dem Termin folgende Unterlagen mit:\n- Ihren Personalausweis\n- den Mietvertrag mit allen Nachträgen\n- den Schriftwechsel mit Ihrer Vermieterin seit Januar 2026",
+    "Das Gespräch dauert etwa eine Stunde. Unsere Kanzlei liegt im zweiten Obergeschoss; ein Aufzug ist vorhanden. Eine Anfahrtsbeschreibung und ein Vollmachtsformular legen wir diesem Schreiben bei.",
+    "Sollten Sie den Termin nicht wahrnehmen können, rufen Sie uns bitte bis zum 24. November 2026 an. Wir vereinbaren dann gern einen neuen Termin."
+  ],
+  "closing": "Mit freundlichen Grüßen",
+  "signature": {
+    "name": "Jonas Brandt",
+    "title": "Rechtsanwalt"
+  },
+  "enclosures": ["Anfahrtsbeschreibung", "Vollmachtsformular"]
+}

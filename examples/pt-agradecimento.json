@@ -1,0 +1,32 @@
+{
+  "$schema": "../schema/letter-md.schema.json",
+  "standard": "uk",
+  "theme": "studio",
+  "lang": "pt-PT",
+  "sender": {
+    "name": "Lume Cerâmica",
+    "tagline": "Atelier de azulejo e cerâmica",
+    "address": ["Rua do Almada 210", "4050-032 Porto"],
+    "email": "ola@lumeceramica.example",
+    "web": "lumeceramica.example"
+  },
+  "recipient": {
+    "address": ["Galeria Vão de Escada", "A/c Sra. D. Teresa Malheiro", "Rua das Oliveiras 88", "4050-449 Porto"]
+  },
+  "place": "Porto",
+  "date": "2026-11-18",
+  "subject": "Agradecimento pela exposição «Barro e Luz»",
+  "salutation": "Exma. Senhora D. Teresa Malheiro,",
+  "body": [
+    "Escrevo-lhe para agradecer, em nome de toda a equipa do atelier, o convite para expor na Galeria Vão de Escada durante o mês de outubro.",
+    "A exposição «Barro e Luz» foi a primeira vez que mostrámos ao público os painéis de azulejo pintados à mão em que trabalhámos durante o último ano. O cuidado com que a sua equipa montou as peças, e a luz que escolheu para a sala do fundo, deram-lhes uma vida que nem nós esperávamos.",
+    "Agradecemos também a visita guiada que organizou para os alunos da escola de artes do bairro. Três deles já nos pediram para visitar o atelier, e vamos recebê-los em dezembro.",
+    "Ficaremos muito contentes se pudermos voltar a trabalhar consigo. Enviamos em anexo algumas fotografias da montagem, que pode usar livremente no arquivo da galeria."
+  ],
+  "closing": "Com os melhores cumprimentos,",
+  "signature": {
+    "name": "Inês Ribeiro Lobo",
+    "title": "Fundadora"
+  },
+  "enclosures": ["Fotografias da montagem"]
+}

@@ -1,0 +1,32 @@
+{
+  "$schema": "../schema/letter-md.schema.json",
+  "standard": "us-modified",
+  "theme": "commons",
+  "lang": "en",
+  "sender": {
+    "name": "Harbor Lantern",
+    "tagline": "Free reading tutors for adults in Portland",
+    "address": ["77 Alder Street", "Portland, ME 04101"],
+    "phone": "(207) 555-0188",
+    "email": "hello@harborlantern.example",
+    "web": "harborlantern.example",
+    "details": ["Harbor Lantern Literacy Project is a nonprofit organization.", "No goods or services were given in return for this gift."]
+  },
+  "recipient": {
+    "address": ["Mr. Desmond Achterberg", "19 Pine Ridge Road", "Falmouth, ME 04105"]
+  },
+  "date": "2026-11-20",
+  "subject": "Thank you for your autumn gift",
+  "salutation": "Dear Desmond,",
+  "body": [
+    "Thank you for your gift of $250, which reached us on November 12. It will buy reading books and bus passes for the learners who meet at the Alder Street library on Tuesday evenings.",
+    "When Rosa started with us in September, she asked for one thing: to read the notes her daughter's teacher sends home. Last week she read one aloud to the whole group. Your gift keeps that room open, with the lights on and a tutor at every table.",
+    "This letter is your receipt. Please keep it with your records.",
+    "If you would like to see a session, come by any Tuesday at six. There is always coffee, and the learners love to meet the people who make the evenings possible."
+  ],
+  "closing": "With warm thanks,",
+  "signature": {
+    "name": "Lucía Ferreira-Holt",
+    "title": "Executive Director"
+  }
+}

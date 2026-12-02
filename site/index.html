@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Letter · Say what you need to write, get a properly laid-out letter on your own letterhead.</title>
+<meta name="description" content="Say what you need to write, get a properly laid-out letter on your own letterhead. DIN 5008, US and UK layouts, mail merge and five letterheads. An open-source agent skill and zero-dependency Node CLI.">
+<link rel="canonical" href="https://isatimur.github.io/letter-md/">
+<meta name="theme-color" content="#eceee9">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Letter">
+<meta property="og:description" content="Say what you need to write, get a properly laid-out letter on your own letterhead.">
+<meta property="og:url" content="https://isatimur.github.io/letter-md/">
+<meta property="og:image" content="https://isatimur.github.io/letter-md/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Letter: two real letters from the engine, one with its DIN 5008 address window and fold lines drawn on it.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Instrument+Sans:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="airmail" aria-hidden="true"></div>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="wordmark" href="./" aria-label="letter-md home"><span class="wm-mark" aria-hidden="true"></span>letter-md</a>
+    <nav aria-label="Sections">
+      <ul class="nav">
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#standards">Standards</a></li>
+        <li><a href="#themes">Letterheads</a></li>
+        <li><a href="#install">Install</a></li>
+        <li><a href="https://github.com/isatimur/letter-md">GitHub</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Agent skill · Node CLI · MIT</p>
+        <h1>Say what you need to write. Get a <em>proper</em> letter.</h1>
+        <p class="lede">Tell your agent what the letter must say. It sets the words on your own letterhead, puts the address where the envelope window is, and hands you one file to print or save as PDF.</p>
+        <div class="cta">
+          <a class="btn" href="#install">Install the skill</a>
+          <a class="btn btn-quiet" href="examples/de-terminbestaetigung.html">Open a real letter</a>
+        </div>
+        <p class="one-liner"><code>npx skills add isatimur/letter-md</code></p>
+      </div>
+      <figure class="hero-stack">
+        <a class="sheet sheet-back" href="examples/tenancy-notice.html"><img src="shots/tenancy-notice.jpg" width="1191" height="1685" alt="A UK solicitors' letter in the Chambers letterhead: spaced serif capitals, a lozenge rule, and a notice to end a tenancy."></a>
+        <a class="sheet sheet-front" href="examples/de-terminbestaetigung.html"><img src="shots/guides-din-b.jpg" width="1191" height="1685" alt="A German DIN 5008 Form B letter with its address field, information block, fold lines at 105 and 210 mm and the hole mark drawn on in dashed lines."></a>
+        <figcaption><span class="dim">DIN 5008 Form B</span> address field 85 × 45 mm at 20, 45 mm · folds at 105 and 210 mm</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="how" class="band">
+    <div class="wrap">
+      <h2 class="sec">How it works</h2>
+      <ol class="steps">
+        <li>
+          <span class="step-no">01</span>
+          <h3>Say what it is for</h3>
+          <p>“Write to my tenant: we accept his notice, the tenancy ends on 31 January.” Give the facts. The agent asks only for what is missing, like the address.</p>
+        </li>
+        <li>
+          <span class="step-no">02</span>
+          <h3>Pick a letterhead</h3>
+          <p>The agent writes the letter as JSON, checks it, and shows it in three letterheads side by side. You choose one, and the layout standard for your country.</p>
+        </li>
+        <li>
+          <span class="step-no">03</span>
+          <h3>Print it, fold it, post it</h3>
+          <p>You get one HTML file. Print it, or save it as PDF. The address lands in the envelope window and the fold marks sit where they should.</p>
+        </li>
+      </ol>
+      <p class="note">It formats what you say. It does not give legal advice, and it does not add claims you did not make.</p>
+    </div>
+  </section>
+
+  <section id="standards">
+    <div class="wrap">
+      <h2 class="sec">Laid out to the millimetre</h2>
+      <p class="sec-lede">Five layouts, each measured from its published source. Run <code>render --guides</code> to see every zone drawn on your own letter.</p>
+      <div class="std-grid">
+        <figure class="std-shot">
+          <a href="examples/job-offer.html"><img src="shots/guides-us-block.jpg" width="1224" height="1584" loading="lazy" alt="A US block letter on US Letter paper with the #10 window drawn at 22.2 mm from the left, the date position and the fold lines at thirds."></a>
+          <figcaption>US block, US Letter, #10 window</figcaption>
+        </figure>
+        <div class="std-table-wrap">
+          <table class="std-table">
+            <caption class="sr">Layout standards and their measurements</caption>
+            <thead><tr><th scope="col">Standard</th><th scope="col">Paper</th><th scope="col">Address field</th><th scope="col">Folds</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">DIN 5008 Form A</th><td>A4</td><td class="m">85 × 40 at 20, 27</td><td class="m">87 · 192</td></tr>
+              <tr><th scope="row">DIN 5008 Form B</th><td>A4</td><td class="m">85 × 45 at 20, 45</td><td class="m">105 · 210</td></tr>
+              <tr><th scope="row">UK business</th><td>A4</td><td class="m">90 × 34 at 20, 50</td><td class="m">99 · 198</td></tr>
+              <tr><th scope="row">US block</th><td>Letter</td><td class="m">114.3 × 16.9 at 22.2, 63.5</td><td class="m">93.1 · 186.3</td></tr>
+              <tr><th scope="row">US modified block</th><td>Letter</td><td class="m">114.3 × 16.9 at 22.2, 63.5</td><td class="m">93.1 · 186.3</td></tr>
+            </tbody>
+          </table>
+          <p class="small">All sizes in mm, from the top-left corner of the sheet. DIN letters print a hole mark at 148.5 mm, put the subject before the salutation, and keep a return-address line in the window. Long letters flow onto continuation pages with a running header and “Page 2 of 3”.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="themes" class="band">
+    <div class="wrap">
+      <h2 class="sec">Five letterheads</h2>
+      <p class="sec-lede">Each one has its own type and its own layout. Every picture here is real output from the engine.</p>
+      <ul class="gallery">
+        <li><a href="examples/tenancy-notice.html"><img src="shots/tenancy-notice.jpg" width="1191" height="1685" loading="lazy" alt="Chambers letterhead: a solicitors' tenancy letter with centred spaced capitals and justified Caslon text."></a><p><b>chambers</b> Law firm. Spaced serif capitals, a lozenge rule, justified Caslon.</p></li>
+        <li><a href="examples/cover-letter.html"><img src="shots/cover-letter.jpg" width="1224" height="1584" loading="lazy" alt="Atelier letterhead: an architect's cover letter with wide grotesk capitals, a contact grid and a millimetre scale bar."></a><p><b>atelier</b> Architect. Wide grotesk, a contact grid, a scale bar.</p></li>
+        <li><a href="examples/thank-you.html"><img src="shots/thank-you.jpg" width="1224" height="1584" loading="lazy" alt="Commons letterhead: a nonprofit thank-you letter with a round green emblem and a green band at the foot."></a><p><b>commons</b> Nonprofit. A round emblem, warm Fraunces, a green foot band.</p></li>
+        <li><a href="examples/job-offer.html"><img src="shots/job-offer.jpg" width="1224" height="1584" loading="lazy" alt="Launch letterhead: a startup job offer with a lime tile wordmark, mono metadata and a handwritten signature."></a><p><b>launch</b> Startup. A tight wordmark, mono details, lots of air.</p></li>
+        <li><a href="examples/complaint.html"><img src="shots/complaint.jpg" width="1191" height="1685" loading="lazy" alt="Studio letterhead: a potter's complaint letter with italic initials in a double ring and bronze spaced capitals."></a><p><b>studio</b> Artisan. Italic initials in a double ring, a bookish serif.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="merge">
+    <div class="wrap merge-grid">
+      <div>
+        <h2 class="sec">One template, a letter per row</h2>
+        <p class="sec-lede">Put <code>{{first_name}}</code> anywhere in the letter and give a spreadsheet as CSV. You get one file with every letter on its own sheets, or one file per person.</p>
+        <pre class="code"><code>letter-md merge thanks.json volunteers.csv
+<span class="c"># wrote thanks-merged.html: 3 letters</span>
+
+letter-md merge thanks.json volunteers.csv \
+  --split letters --name-by first_name
+<span class="c"># 001-ama.html  002-henrik.html  003-wen.html</span></code></pre>
+        <p class="small">Every value is plain text. A value that holds <code>&lt;script&gt;</code> or <code>{{x}}</code> prints as written.</p>
+      </div>
+      <figure class="merge-shot">
+        <a href="examples/merge-volunteers.html"><img src="shots/merge-volunteers.jpg" width="3912" height="1800" loading="lazy" alt="Three thank-you letters from one template, each with its own name, address, library and a personal note."></a>
+      </figure>
+    </div>
+  </section>
+
+  <section id="examples" class="band">
+    <div class="wrap">
+      <h2 class="sec">Examples</h2>
+      <p class="sec-lede">Fictional people and businesses. Open one, then print it.</p>
+      <ul class="ex-list">
+        <li><a href="examples/job-offer.html"><span class="ex-k">Job offer</span><span class="ex-m">launch · US block · en</span></a></li>
+        <li><a href="examples/tenancy-notice.html"><span class="ex-k">Tenancy notice</span><span class="ex-m">chambers · UK · en</span></a></li>
+        <li><a href="examples/thank-you.html"><span class="ex-k">Thank-you for a gift</span><span class="ex-m">commons · US modified · en</span></a></li>
+        <li><a href="examples/complaint.html"><span class="ex-k">Complaint, two pages</span><span class="ex-m">studio · UK · en</span></a></li>
+        <li><a href="examples/cover-letter.html"><span class="ex-k">Cover letter</span><span class="ex-m">atelier · US modified · en</span></a></li>
+        <li><a href="examples/de-terminbestaetigung.html"><span class="ex-k">Terminbestätigung</span><span class="ex-m">chambers · DIN 5008 B · de</span></a></li>
+        <li><a href="examples/pt-agradecimento.html"><span class="ex-k">Agradecimento</span><span class="ex-m">studio · UK · pt-PT</span></a></li>
+        <li><a href="examples/merge-volunteers.html"><span class="ex-k">Mail merge, three letters</span><span class="ex-m">commons · US modified · CSV</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="install">
+    <div class="wrap">
+      <h2 class="sec">Install</h2>
+      <div class="install">
+        <div>
+          <h3>Claude Code plugin</h3>
+          <pre class="code"><code>/plugin marketplace add isatimur/letter-md
+/plugin install letter-md@letter-md</code></pre>
+        </div>
+        <div>
+          <h3>Any agent, with skills.sh</h3>
+          <pre class="code"><code>npx skills add isatimur/letter-md</code></pre>
+        </div>
+        <div>
+          <h3>Just the CLI</h3>
+          <pre class="code"><code>npx letter-md render letter.json --theme chambers --standard din-b</code></pre>
+        </div>
+      </div>
+      <p class="small">Node 20 or newer. No dependencies. PDF export uses Playwright only if you already have it; otherwise print from the browser.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div>
+      <p class="wordmark"><span class="wm-mark" aria-hidden="true"></span>letter-md</p>
+      <p class="small">MIT licence. Made by <a href="https://github.com/isatimur">Timur Isachenko</a>. <a href="https://github.com/isatimur/letter-md">Source on GitHub</a>.</p>
+    </div>
+    <nav aria-label="More agent skills">
+      <p class="foot-h">More agent skills</p>
+      <ul class="more">
+        <li><a href="https://isatimur.github.io/presentation-md/">presentation-md</a></li>
+        <li><a href="https://isatimur.github.io/menu-md/">menu-md</a></li>
+        <li><a href="https://isatimur.github.io/invoice-md/">invoice-md</a></li>
+        <li><a href="https://isatimur.github.io/certificate-md/">certificate-md</a></li>
+      </ul>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

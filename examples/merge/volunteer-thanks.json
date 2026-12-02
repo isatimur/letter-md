@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schema/letter-md.schema.json",
+  "standard": "us-block",
+  "theme": "commons",
+  "lang": "en",
+  "sender": {
+    "name": "Harbor Lantern",
+    "tagline": "Free reading tutors for adults in Portland",
+    "address": ["77 Alder Street", "Portland, ME 04101"],
+    "phone": "(207) 555-0188",
+    "email": "hello@harborlantern.example",
+    "web": "harborlantern.example",
+    "details": ["Harbor Lantern Literacy Project is a nonprofit organization."]
+  },
+  "recipient": {
+    "address": ["{{full_name}}", "{{street}}", "{{city}}"]
+  },
+  "date": "2026-12-01",
+  "subject": "Thank you for a year at the {{site}} table",
+  "salutation": "Dear {{first_name}},",
+  "body": [
+    "Thank you for tutoring with Harbor Lantern this year. Every week you gave your {{day}} evenings to the learners at {{site}}, and they noticed.",
+    "{{note}}",
+    "We will hold our winter supper on Saturday, December 19, at the Alder Street library. Please come as our guest, and bring someone you would like to meet the group."
+  ],
+  "closing": "With warm thanks,",
+  "signature": {
+    "name": "Lucía Ferreira-Holt",
+    "title": "Executive Director"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "Letter",
+      "description": "Say what you need to write, get a properly laid-out letter on your own letterhead.",
+      "skills": ["letter-md"]
+    }
+  ]
+}

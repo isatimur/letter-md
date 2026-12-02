@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/letter-md.schema.json",
+  "standard": "uk",
+  "theme": "studio",
+  "lang": "en",
+  "sender": {
+    "name": "Wren & Kiln",
+    "tagline": "Hand-thrown stoneware",
+    "monogram": "WK",
+    "address": ["Unit 4, Tanyard Workshops", "Frome BA11 1RS"],
+    "email": "studio@wrenandkiln.example",
+    "web": "wrenandkiln.example",
+    "details": ["Wren & Kiln is the trading name of Mae Wren, potter."]
+  },
+  "recipient": {
+    "address": ["Customer Relations", "Halvard Kiln Supply Ltd", "Brunel Trading Estate", "Swindon SN2 8BX"]
+  },
+  "date": "2026-11-23",
+  "reference": "WK-2026-118",
+  "yourReference": "Order 55190",
+  "subject": "Faulty kiln controller and three missed repair visits",
+  "salutation": "Dear Sir or Madam,",
+  "body": [
+    "I am writing about the electric kiln and digital controller I bought from you on 14 July 2026 under order 55190. The controller has failed four times in four months, and your engineer has missed three booked visits. I have tried to settle this by phone and email, and I am now writing to ask for a clear answer.",
+    "The kiln is the centre of my studio. I fire it three times a week for a small range of tableware that I sell to two local cafés and at a weekly market. Each failed firing costs me the work inside the kiln, the clay and glaze, the electricity, and the day I spent preparing the load.",
+    "Here is what has happened so far:\n- 2 September: the controller stopped mid-firing at 1,040 °C with error E-07. I lost a full load of mugs.\n- 9 September: your engineer did not arrive for the booked visit. Nobody called.\n- 30 September: the same error, during a bisque firing.\n- 7 October: the engineer arrived, reset the controller and left. He said the thermocouple looked fine.\n- 21 October: the controller froze with a blank screen. I lost a load of plates for a café order.\n- 28 October and 11 November: two more booked visits. Nobody came to either.\n- 18 November: error E-07 again.",
+    "Each time I called your service line I gave the order number and was told someone would call me back within two working days. I have a record of nine calls and five emails. I received one reply, on 8 October, which said the case was closed.",
+    "I have kept the failed pieces from each firing, with photographs and the controller's error log. Copies of the photographs, my invoice and the emails are enclosed.",
+    "I would like you to do one of the following within fourteen days of this letter:\n- replace the controller with a new unit and send an engineer to fit and test it, on a date we agree in writing, or\n- collect the kiln and controller and refund the price I paid.",
+    "I would also like you to cover the cost of the materials lost in the three failed firings. My list of those costs is enclosed.",
+    "I have enjoyed working with your company before, and I would rather settle this with you directly. Please reply in writing to the address above, quoting my reference, or email me at studio@wrenandkiln.example."
+  ],
+  "closing": "Yours faithfully,",
+  "signature": {
+    "name": "Mae Wren",
+    "title": "Potter and owner"
+  },
+  "enclosures": ["Invoice for order 55190", "Photographs of the failed firings", "Copies of emails, 2 September to 18 November", "List of lost materials and costs"]
+}

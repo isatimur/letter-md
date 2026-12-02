@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/letter-md.schema.json",
+  "standard": "us-modified",
+  "theme": "atelier",
+  "lang": "en",
+  "sender": {
+    "name": "Noor Haddad",
+    "tagline": "Architect, M.Arch.",
+    "address": ["1120 West Cullerton Street, Apt 2", "Chicago, IL 60608"],
+    "phone": "(312) 555-0176",
+    "email": "noor.haddad@mail.example"
+  },
+  "recipient": {
+    "address": ["Ms. Elin Marsh, Hiring Committee", "Marsh Okafor Studio", "300 North Canal Street, Floor 6", "Chicago, IL 60606"]
+  },
+  "date": "2026-11-12",
+  "subject": "Application for the Project Architect position",
+  "salutation": "Dear Ms. Marsh:",
+  "body": [
+    "I am applying for the Project Architect position that Marsh Okafor Studio posted on November 3. I have spent six years designing small public buildings in timber and brick, and I would like to bring that work to your library and school projects.",
+    "At my current practice I led the design of a branch library for a town of nine thousand people, from the first community meeting to the day the doors opened. I drew the construction set, ran the weekly site meetings, and worked with the carpenters on the glulam roof details.",
+    "Your studio's approach to daylight is the reason I am writing. I have studied how your reading rooms use clerestory windows and deep reveals, and I would be glad to talk about how I have handled glare and heat gain in my own work.",
+    "My résumé and a short portfolio are enclosed. I am available for an interview at any time that suits the committee, and I can bring drawings and models from the library project."
+  ],
+  "closing": "Sincerely,",
+  "signature": {
+    "name": "Noor Haddad"
+  },
+  "enclosures": ["Résumé", "Portfolio, 12 pages"]
+}
